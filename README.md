@@ -55,14 +55,11 @@
 ### 🌐 Let's Connect and Grow Together!
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/moein-akbari" target="_blank">
     <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/linkedin.svg" alt="LinkedIn" width="38" />
   </a>
-  <a href="https://t.me/YOUR_TELEGRAM" target="_blank">
+  <a href="https://t.me/Moein_akbariii" target="_blank">
     <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/telegram.svg" alt="Telegram" width="38" />
-  </a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM" target="_blank">
-    <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/instagram.svg" alt="Instagram" width="38" />
   </a>
   <a href="mailto:moein.moa@gmail.com">
     <img src="https://img.shields.io/badge/Email-moein.moa%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
