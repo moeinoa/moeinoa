@@ -37,8 +37,7 @@
 <p>
   <img src="https://img.shields.io/badge/Role-Senior%20WordPress%20Dev-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Role" /><br/>
   <img src="https://img.shields.io/badge/Experience-8%2B%20Years-0F766E?style=for-the-badge" alt="Experience" /><br/>
-  <img src="https://img.shields.io/badge/Main%20Stack-PHP%20%7C%20JS%20%7C%20WP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="Stack" /><br/>
-  <img src="https://img.shields.io/github/followers/moeinoa?label=Followers&style=for-the-badge&color=1F2937" alt="Followers" />
+  <img src="https://img.shields.io/badge/Main%20Stack-PHP%20%7C%20JS%20%7C%20WP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="Stack" />
 </p>
 
 ### 🧰 Core Focus
