@@ -1,0 +1,44 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2027"/>
+      <stop offset="50%" stop-color="#203A43"/>
+      <stop offset="100%" stop-color="#2C5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.15" cy="0.2" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.8" r="0.5">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#glow1)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#glow2)"/>
+
+  <!-- Subtle grid dots -->
+  <g opacity="0.08" fill="#ffffff">
+    <circle cx="80" cy="50" r="2"/><circle cx="120" cy="50" r="2"/><circle cx="160" cy="50" r="2"/>
+    <circle cx="80" cy="90" r="2"/><circle cx="120" cy="90" r="2"/><circle cx="160" cy="90" r="2"/>
+    <circle cx="1040" cy="150" r="2"/><circle cx="1080" cy="150" r="2"/><circle cx="1120" cy="150" r="2"/>
+    <circle cx="1040" cy="190" r="2"/><circle cx="1080" cy="190" r="2"/><circle cx="1120" cy="190" r="2"/>
+  </g>
+
+  <!-- Accent line -->
+  <rect x="460" y="138" width="280" height="3" rx="1.5" fill="url(#accent)" opacity="0.9"/>
+
+  <!-- Name & subtitle -->
+  <text x="600" y="114" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">
+    Moein Akbari
+  </text>
+  <text x="600" y="176" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="0.5">
+    Senior WordPress Developer  •  Custom Plugins &amp; Themes
+  </text>
+</svg>

@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Banner (می‌تونید عکس بنر دلخواهتون رو جایگزین کنید) -->
+<!-- Local SVG Banner (always loads reliably on GitHub) -->
 <a href="https://github.com/moeinoa">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Moein%20Akbari&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20WordPress%20Developer%20%7C%20Custom%20Plugins%20%26%20Themes&descAlignY=60&descSize=18" alt="Moein Akbari Banner" width="100%"/>
+  <img src="assets/banner.svg" alt="Moein Akbari Banner" width="100%"/>
 </a>
 
 <h1>Hi, I'm Moein Akbari! 👋</h1>
@@ -17,7 +17,7 @@
   </a>
 </p>
 
-<!-- انیمیشن مار مشارکت‌های گیت‌هاب (بعد از فعال کردن GitHub Action کار می‌کنه) -->
+<!-- GitHub Contribution Snake -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moeinoa/moeinoa/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moeinoa/moeinoa/output/github-snake.svg" />
@@ -30,20 +30,27 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
-### 📊 GitHub Stats
+### 📊 GitHub Overview
 
-<p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=moeinoa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Moein's GitHub Stats" />
+<p>
+  <img src="https://img.shields.io/badge/Role-Senior%20WordPress%20Dev-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Role" /><br/>
+  <img src="https://img.shields.io/badge/Experience-8%2B%20Years-0F766E?style=for-the-badge" alt="Experience" /><br/>
+  <img src="https://img.shields.io/badge/Main%20Stack-PHP%20%7C%20JS%20%7C%20WP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="Stack" /><br/>
+  <img src="https://img.shields.io/github/followers/moeinoa?label=Followers&style=for-the-badge&color=1F2937" alt="Followers" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moeinoa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</p>
+### 🧰 Core Focus
+
+- Custom WordPress Plugins
+- Theme Design & Optimization
+- Dynamic Price Tables & Proforma Tools
+- SEO Schema & Semantic HTML5
+- Media Auditing & Cleanup Utilities
 
 </td>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
 ### 🌐 Let's Connect and Grow Together!
 
@@ -57,8 +64,8 @@
   <a href="https://www.instagram.com/YOUR_INSTAGRAM" target="_blank">
     <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/instagram.svg" alt="Instagram" width="38" />
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/gmail.svg" alt="Email" width="38" />
+  <a href="mailto:moein.moa@gmail.com">
+    <img src="https://img.shields.io/badge/Email-moein.moa%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
